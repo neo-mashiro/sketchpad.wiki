@@ -1,1 +1,1 @@
-For quick references.
+Wiki pages for quick references.
