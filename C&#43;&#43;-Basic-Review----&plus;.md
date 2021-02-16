@@ -1,3 +1,5 @@
+&#9658;
+
 ```c++
 /* compile, link and run */
 
