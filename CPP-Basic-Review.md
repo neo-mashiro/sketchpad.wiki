@@ -1,4 +1,4 @@
-&#9658;
+## Basic Note
 
 ```c++
 /* compile, link and run */
