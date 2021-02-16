@@ -1,11 +1,13 @@
 # Useful Visual Studio Shortcuts
 
-- Ctrl + Shift + / = toggle comments (would fail if there are empty lines in the selected code block)
-- Ctrl + K + C/U = comment/uncomment (always works)
-- Ctrl + h  (find and replace)
-- Ctrl + r + r = Renames A Property
-- CTRL+K+F Formats Sloppy Code
-- Ctrl + Alt + Click = Multi-caret editing
-- Alt + drag = block modify (column mode)
-- Alt + ↑/↓ = move block of code
-- Alt + Enter = Quick Action (light bulb suggestions)
+Hot Key            | Function
+------------------ | --------------------------------------------------------------------------------
+Ctrl + Shift + /   | toggle comments (if there's no empty lines in the selected block)
+Ctrl + K + C / U   | comment / uncomment (always work)
+Ctrl + H           | find and replace
+Ctrl + R + R       | rename a property (variable, function, etc.)
+CTRL + K + F       | clean code format
+Ctrl + Alt + Click | multi-caret edit
+Alt + Drag         | block edit / column mode
+Alt + ↑ / ↓        | move block up and down
+Alt + Enter        | show quick actions (light bulb suggestions)
