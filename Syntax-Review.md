@@ -1,4 +1,4 @@
-# Basic Note
+# C++ Basic Note
 
 ```c++
 /* compile, link and run */
