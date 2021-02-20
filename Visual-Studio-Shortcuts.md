@@ -3,7 +3,7 @@
 Hot Key            | Function
 ------------------ | --------------------------------------------------------------------------------
 Ctrl + Shift + /   | toggle comments (if there's no empty lines in the selected block)
-Ctrl + K + C / U   | comment / uncomment (always work)
+Ctrl + K + C / U   | comment / uncomment (always work, even with GLSL code)
 Ctrl + H           | find and replace
 Ctrl + R + R       | rename a property (variable, function, etc.)
 CTRL + K + F       | clean code format
