@@ -1,3 +1,11 @@
+# Year 2021
+
+Pass by references vs pointers: use references whenever you can (preferred), and pointers when you have to.
+
+The best way to return multiple values from a function: define a struct instead of using tuples, etc.
+
+
+
 # C++ Basic Note
 
 ```c++
