@@ -1,5 +1,3 @@
-# Useful Visual Studio Shortcuts
-
 Hot Key            | Function
 ------------------ | --------------------------------------------------------------------------------
 Ctrl + Shift + /   | toggle comments (if there's no empty lines in the selected block)
