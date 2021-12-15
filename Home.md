@@ -1,1 +1,1 @@
-Welcome to the OpenGL wiki!
+Welcome to the sketchpad wiki!
