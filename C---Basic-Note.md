@@ -2,9 +2,6 @@ Pass by references vs pointers: use references whenever you can (preferred), and
 
 The best way to return multiple values from a function: define a struct instead of using tuples, etc.
 
-
-# C++ Basic Note
-
 ```c++
 /* compile, link and run */
 
