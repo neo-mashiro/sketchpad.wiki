@@ -20,4 +20,6 @@ Ctrl + Shift + P | command palette
 - Clang-format: clean code format with one click
 - Developer: Generate Color Theme From Current Settings
 - Developer: Inspect Editor Tokens and Scopes
+- Convert Indentation to Spaces
+- Toggle Render Whitespaces
 - ...
